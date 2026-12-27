@@ -4,6 +4,8 @@ title: Water districts
 permalink: /water-districts/
 ---
 
+**Status: Simulated demand and delivery. Deeper supplier gameplay is in development.**
+
 In B-Sim, a water district is a Stakeholder with an area it serves and
 relationships to Features that supply water. Open **Data → Water supply** to
 browse districts or open district history. You can also inspect a source such
@@ -38,7 +40,10 @@ District.
 [ELCO's water sources](https://www.elcowater.org/source-of-elco-s-water) ·
 [Soldier Canyon Water Treatment Authority](https://www.soldiercanyon.com/who-we-are)
 
-B-Sim represents supply through the connections available in its model. Read
+B-Sim represents supply through the connections available in its model. See
+[intakes and treatment facilities]({{ '/water-facilities/' | relative_url }})
+for the separate Soldier Canyon sites and the development view of the supply
+chain. Read
 district delivery and shortage as outcomes of that simulation, including its
 modeled sources and constraints. The real system includes treatment,
 distribution, and operating arrangements beyond what those totals describe.

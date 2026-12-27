@@ -4,6 +4,8 @@ title: Catchments
 permalink: /catchments/
 ---
 
+**Status: Modeled runoff and a selectable drainage area.**
+
 A catchment is an area of land whose drainage converges at a common outlet.
 That outlet can be a point along a stream or on the edge of a reservoir.
 [U.S. Geological Survey](https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins)

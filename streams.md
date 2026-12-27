@@ -4,6 +4,9 @@ title: Streams and conveyance
 permalink: /streams/
 ---
 
+**Status: Routing is simulated on connected reaches. Other mapped waterways
+provide visual context.**
+
 A **reach** is a segment of a waterway that B-Sim can inspect and connect to
 other parts of the network. A river can span many reaches. Water can also move
 between Features through engineered channels or closed connections.

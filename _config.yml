@@ -3,3 +3,6 @@ description: A player reference for Bureaucracy Simulator and the real systems i
 url: https://ikegentz.github.io
 baseurl: /bureaucracy-simulator-wiki
 theme: minima
+header_pages:
+  - survey.md
+  - architect.md

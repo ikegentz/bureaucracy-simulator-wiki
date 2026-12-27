@@ -4,6 +4,9 @@ title: Water bodies
 permalink: /water-bodies/
 ---
 
+**Status: Storage is simulated for connected reservoirs. Other mapped water
+bodies provide visual context.**
+
 A water body is a mapped lake, reservoir, or pond. Where B-Sim models storage,
 it can hold water between simulation steps, receive inflows, and pass water
 downstream or supply a district through a modeled connection.
