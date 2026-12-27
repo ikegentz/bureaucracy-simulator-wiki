@@ -13,20 +13,19 @@ closer. **Scene → Camera views** jumps to preset viewpoints.
 
 | Control | What it opens |
 | --- | --- |
-| **Scene** | [Parcels and boundaries]({{ '/boundaries/' | relative_url }}), surface streams, buried links and pipelines, 2D and 3D scenery, Natural and NLCD ground views, camera presets, and map data overlays. |
-| **Data → Hydrology** | [Hydrology Topology]({{ '/streams/' | relative_url }}), catchment runoff, and [previous-day precipitation]({{ '/weather-and-time/' | relative_url }}). |
-| **Data → Water supply** | [Water district]({{ '/water-districts/' | relative_url }}) territories, monthly demand, shortage to date, and district history. |
-| **Inspect** | The current selection, its details, and connected Features and Stakeholders. |
 | **Build** | [Architect]({{ '/architect/' | relative_url }}) tools for a plan, reservoir, and its stream connections. |
+| **Hat and stats strip** | Click the strip to unfold the Inspector for the current selection. Click a district’s demand readout to open its history. |
+| **Scene** | [Parcels and boundaries]({{ '/boundaries/' | relative_url }}), [Hydrology Topology]({{ '/streams/' | relative_url }}), precipitation, surface streams, buried pipelines, scenery, camera presets, and district overlays. The monthly demand and shortfall legends offer a **Data** button for district history. |
 | **Advance day / Advance month** | Progresses the [simulation calendar]({{ '/weather-and-time/' | relative_url }}). |
 | **Game menu (…)** | Shadows and quit. |
 
 ## Inspect a place or a relationship
 
-Click the map to see what is under the pointer. Where several selectable
-items overlap, choose the one you want from the picker. Open water selects
-storage where available. Land can contain a [parcel]({{ '/parcels/' | relative_url }}),
-a catchment, and a service area at the same location.
+Click the map to select what is under the pointer. Click the Hat and stats
+strip to see its details when the Inspector is collapsed. Where several
+items overlap, choose one from the picker. Open water selects storage where
+available. Land can contain a [parcel]({{ '/parcels/' | relative_url }}), a
+catchment, and a service area at the same location.
 
 A **Feature** is a part of the world, such as a reservoir or a reach. A
 **Stakeholder** is a person or institution represented through what it uses
@@ -34,3 +33,14 @@ or does. In the water slice, districts and suppliers are examples. Choose a
 row in either table to follow that relationship, and use **Zoom to** when the
 selection has a mapped position. **Pop out** and **Dock** let you move the
 inspector or district history off the map and bring it back.
+
+## Stakeholder Hats
+
+Select a water district or supplier and use **Put on stakeholder hat** in the
+Inspector, or accept the preview in the dock. The Hat highlights the routes
+and relationships relevant to that Stakeholder. Other items stay available
+to inspect. A water district Hat also highlights its service area on the map.
+
+Wearing a Hat pins a tab under the dock for this session. Click a pinned tab
+to change perspective while keeping the current selection. Use **×** to take
+off the active Hat and keep the tabs, or right-click a tab to unpin it.

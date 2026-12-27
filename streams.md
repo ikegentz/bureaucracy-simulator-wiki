@@ -19,7 +19,7 @@ between Features through engineered channels or closed connections.
 
 ## Follow a route in Survey
 
-Open **Data → Hydrology Topology** and follow the arrowheads downstream.
+Open **Scene → Hydrology Topology** and follow the arrowheads downstream.
 Cyan marks mapped channels, amber marks routing through standing water, and
 dashed violet marks buried or schematic links. A violet line shows a modeled
 connection. Its exact alignment and construction type can require separate

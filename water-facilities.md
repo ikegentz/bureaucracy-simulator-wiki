@@ -4,8 +4,7 @@ title: Intakes and treatment facilities
 permalink: /water-facilities/
 ---
 
-**Status: Existing supply accounting. Separate facility and parcel inspection
-is in development.**
+**Status: Supply accounting and inspection of separate facilities and their parcels.**
 
 An intake takes raw water from a source. A treatment plant prepares that water
 for distribution. In the installed Front Range slice, connected
@@ -15,19 +14,19 @@ such as filtration and disinfection are outside that accounting.
 
 ## Soldier Canyon
 
-The development build gives the intake and plant separate map locations and
+The intake and plant have separate map locations and
 relationships. Its **Connection chain** can show a path from
 [Horsetooth Reservoir]({{ '/water-bodies/' | relative_url }}) through Soldier
-Canyon Intake and Soldier Canyon Filter Plant to a supplier such as East
-Larimer County Water District (ELCO). Choose the plant to inspect the campus
+Canyon Intake and Soldier Canyon Filter Plant to East Larimer County Water
+District (ELCO). The chain includes a raw-water pipeline, a treated-water
+pipeline, and an ELCO delivery point. The pilot uses approximate buried
+links to make handoffs visible on the map. Choose the plant to inspect the campus
 and its [host parcel]({{ '/parcels/' | relative_url }}). The intake has its own
 site. A service area shows the geography of supply at district scale.
 Individual household connections remain outside this view.
 
-<figure>
-  <img src="{{ '/assets/topics/water-facilities/soldier-canyon.png' | relative_url }}" alt="Development build showing Horsetooth Reservoir, the Soldier Canyon intake, and the filter plant in a connection chain">
-  <figcaption>Development preview of the Soldier Canyon facility and its upstream connections in Survey.</figcaption>
-</figure>
+Wear the ELCO [Stakeholder Hat]({{ '/survey/#stakeholder-hats' | relative_url }})
+to emphasize its branch while exploring the shared plant.
 
 The real Soldier Canyon Water Treatment Authority operates the plant, which
 receives raw water from Horsetooth and the Cache la Poudre. ELCO, North Weld,

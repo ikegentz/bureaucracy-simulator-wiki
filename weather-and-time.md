@@ -16,7 +16,7 @@ pauses advancement at a completed tick while you work.
 
 ## Precipitation, snow, and runoff
 
-**Data → Hydrology → Previous-day precipitation** shows the most recently
+**Scene → Previous-day precipitation** shows the most recently
 completed day where data is available. Select a [catchment]({{ '/catchments/' | relative_url }})
 to see the date and precipitation depth. Use **Hydrology Topology** and
 **Show catchment runoff** to find the receiving reach or storage Feature.
