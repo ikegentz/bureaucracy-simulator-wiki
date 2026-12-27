@@ -11,4 +11,5 @@ the systems you see in the game relate to the real world.
 
 - [Water bodies]({{ '/water-bodies/' | relative_url }}) explains storage, reservoir connections, and Horsetooth.
 - [Catchments]({{ '/catchments/' | relative_url }}) shows how to trace runoff from land to a stream or reservoir.
+- [Streams and conveyance]({{ '/streams/' | relative_url }}) explains reaches, canals, pipelines, and what the map arrows mean.
 - [Water districts]({{ '/water-districts/' | relative_url }}) explains demand, supply, and who draws water from a source.

@@ -10,6 +10,16 @@ browse districts or open district history. You can also inspect a source such
 as [Horsetooth Reservoir]({{ '/water-bodies/' | relative_url }}) and follow its
 Stakeholder relationships to see who draws from it.
 
+<figure>
+  <img src="{{ '/assets/topics/water-districts/front-range-territories.png' | relative_url }}" alt="Front Range map with water district footprints in lavender, teal, pink, and yellow around Fort Collins">
+  <figcaption>The wider Front Range territory view. The colored footprints show the extent of modeled district service areas.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/topics/water-districts/district-inspector.png' | relative_url }}" alt="A selected water district footprint and its relationship inspector beside the district history panel">
+  <figcaption>Inspecting one district. The relationship panel identifies connected water Features, and the history panel sits alongside it.</figcaption>
+</figure>
+
 ## Reading supply and demand
 
 **Demand** is the water the district requests in the simulation. **Delivery**

@@ -8,6 +8,11 @@ A water body is a mapped lake, reservoir, or pond. Where B-Sim models storage,
 it can hold water between simulation steps, receive inflows, and pass water
 downstream or supply a district through a modeled connection.
 
+<figure>
+  <img src="{{ '/assets/topics/water-bodies/horsetooth-inspector.png' | relative_url }}" alt="Horsetooth Reservoir outlined west of Fort Collins with its reservoir inspection panel open">
+  <figcaption>Horsetooth Reservoir selected in Survey. The inspector shows the reservoir and its connected Features and Stakeholders.</figcaption>
+</figure>
+
 ## What to inspect
 
 Select open water in **Survey**. For a water body with modeled storage,
@@ -16,7 +21,7 @@ currently releasable volume, and storage headroom. **AF** means acre-feet, a
 unit of volume. The reserve is the volume held back in the model. Headroom
 tells you how much more the reservoir can hold.
 
-Use **Features** to follow linked inlets, outlets, and contributing
+Use **Features** to follow linked inlets, outlets, [stream reaches]({{ '/streams/' | relative_url }}), and contributing
 [catchments]({{ '/catchments/' | relative_url }}). **Stakeholders** can show
 the [water districts]({{ '/water-districts/' | relative_url }}) that draw
 from the reservoir. Read the relationship label to see what each connection means.

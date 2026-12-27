@@ -15,7 +15,12 @@ That outlet can be a point along a stream or on the edge of a reservoir.
    highlights the footprint and animates a trace toward its receiving Feature.
 3. Follow the receiver in **Features**. At Horsetooth, some nearby catchments
    drain directly into the [reservoir]({{ '/water-bodies/' | relative_url }}).
-   Others join a mapped stream first.
+   Others join a mapped [stream]({{ '/streams/' | relative_url }}) first.
+
+<figure>
+  <img src="{{ '/assets/topics/catchments/horsetooth-runoff.png' | relative_url }}" alt="Highlighted catchment beside Horsetooth Reservoir with runoff arrows and the receiver named in the inspector">
+  <figcaption>A selected catchment beside Horsetooth. The Features table names the reservoir it drains into.</figcaption>
+</figure>
 
 ## What the trace represents
 
