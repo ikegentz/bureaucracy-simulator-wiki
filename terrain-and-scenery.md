@@ -4,8 +4,8 @@ title: Terrain and scenery
 permalink: /terrain-and-scenery/
 ---
 
-**Status: Terrain shapes physical water projects. Most scenery is visual
-context.**
+**Status: Terrain shapes physical plans. Mapped at-grade roads can be edited
+in plans. Most scenery is visual context.**
 
 The playable Front Range corridor covers Horsetooth, Fort Collins, the
 Loveland area, and east toward Windsor. The wider map provides context around
@@ -41,8 +41,10 @@ Roads, driveways, curb and lane markings, lots, sidewalks, trails, railway
 alignments, and bridge structures help show what occupies a proposed site.
 Many flat surfaces follow the ground, while structures such as bridge decks
 can sit above it. Local terrain shaping helps keep routes and channels readable
-where they meet. Vehicle trips, rail operations, and network construction are
-outside the current playable slice.
+where they meet. In a [plan]({{ '/architect/#streets-and-parcels' | relative_url }}),
+you can cut a section of a mapped at-grade road or track and preview the gap.
+Bridge and tunnel structures are visual. The current slice leaves vehicle
+trips and rail operations to future simulation.
 
 See the [Cesium cutover](https://ikegentz.github.io/bureaucracy-simulator-devlog/history/2026-11-20-switching-to-cesium/)
 and [regional pavement release](https://ikegentz.github.io/bureaucracy-simulator-devlog/releases/2026-12-23-streets-at-ground-level/)

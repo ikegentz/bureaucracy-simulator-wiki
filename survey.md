@@ -13,7 +13,7 @@ closer. **Scene → Camera views** jumps to preset viewpoints.
 
 | Control | What it opens |
 | --- | --- |
-| **Build** | [Architect]({{ '/architect/' | relative_url }}) tools for a plan, reservoir, and its stream connections. |
+| **Build** | [Plans and Build tools]({{ '/architect/' | relative_url }}) for streets, parcels, reservoirs, and stream connections. |
 | **Hat and stats strip** | Click the strip to unfold the Inspector for the current selection. Click a district’s demand readout to open its history. |
 | **Scene** | [Parcels and boundaries]({{ '/boundaries/' | relative_url }}), [Hydrology Topology]({{ '/streams/' | relative_url }}), precipitation, surface streams, buried pipelines, scenery, camera presets, and district overlays. The monthly demand and shortfall legends offer a **Data** button for district history. |
 | **Advance day / Advance month** | Progresses the [simulation calendar]({{ '/weather-and-time/' | relative_url }}). |

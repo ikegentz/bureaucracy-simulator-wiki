@@ -4,13 +4,22 @@ title: Parcels
 permalink: /parcels/
 ---
 
-**Status: Inspectable map layer with facility and service-area relationships.**
+**Status: Inspectable map layer with facility and service-area relationships.
+Plans show mapped parcels and proposed removals.**
 
 A parcel is a mapped piece of land. Turn on **Scene → Parcels** in
-[Survey]({{ '/survey/' | relative_url }}), zoom in, and click a lot to inspect
+[Survey]({{ '/survey/' | relative_url }}), zoom in, and click a parcel to inspect
 it. Where layers overlap, use the picker to select the parcel rather than a
 water feature or service area. Coverage depends on the area of the world with
 parcel data.
+
+## Parcels in a plan
+
+An active [plan]({{ '/architect/' | relative_url }}) shows mapped parcel
+boundaries inside its extent. If a proposed street crosses a mapped parcel,
+the tool marks it with a red X. Placing the street stages removal of the whole
+parcel and its buildings. The draft shows the result immediately. Closing the
+draft restores the live view, and committing the plan applies the removal.
 
 ## Soldier Canyon Filter Plant
 

@@ -5,7 +5,7 @@ title: B-Sim Wiki
 
 A reference to the playable Front Range world and the real systems it draws on.
 Start with [Survey]({{ '/survey/' | relative_url }}) to explore or
-[Architect]({{ '/architect/' | relative_url }}) to plan a change.
+[Plans and Build tools]({{ '/architect/' | relative_url }}) to plan a change.
 
 ## Water and weather
 
@@ -24,8 +24,8 @@ Start with [Survey]({{ '/survey/' | relative_url }}) to explore or
 | --- | --- |
 | [Terrain and scenery]({{ '/terrain-and-scenery/' | relative_url }}) | Streams terrain, buildings, vegetation, and 2D map detail. Terrain constrains water projects. |
 | [Land cover]({{ '/terrain-and-scenery/#land-cover' | relative_url }}) | Displays mapped forest, grass, cropland, wetlands, developed land, and other cover classes. |
-| [Roads, rail, bridges, and paths]({{ '/terrain-and-scenery/#roads-rail-bridges-and-paths' | relative_url }}) | Shows transport infrastructure and local terrain fits. Traffic and freight are outside this slice. |
-| [Parcels]({{ '/parcels/' | relative_url }}) | Inspect land records, follow facility-to-parcel links, and browse mapped parcels in water service areas. |
+| [Roads, rail, bridges, and paths]({{ '/terrain-and-scenery/#roads-rail-bridges-and-paths' | relative_url }}) | Shows transport infrastructure. The Street tool can cut mapped at-grade roads and tracks in a plan. |
+| [Parcels]({{ '/parcels/' | relative_url }}) | Inspect land records and service areas. In a plan, see mapped boundaries and preview parcel removals caused by streets. |
 | [Cities and boundaries]({{ '/boundaries/' | relative_url }}) | Shows geographic context and watershed, catchment, and service-area overlays. City government and boundary changes are outside this slice. |
 
 ## Tools and relationships
@@ -34,5 +34,5 @@ Start with [Survey]({{ '/survey/' | relative_url }}) to explore or
 | --- | --- |
 | [Survey and inspection]({{ '/survey/' | relative_url }}) | Explores the map, selects Features and Stakeholders, and follows known relationships. |
 | [Stakeholder Hats]({{ '/survey/#stakeholder-hats' | relative_url }}) | Pin and switch perspectives while keeping the same Feature selected. |
-| [Architect and Plans]({{ '/architect/' | relative_url }}) | Drafts and commits connected reservoir projects with earthworks, inlet and outlet routes, and water users. |
+| [Plans and Build tools]({{ '/architect/' | relative_url }}) | Draft and commit local streets, parcel layouts, and connected water projects. |
 | [Beyond the Front Range slice]({{ '/architect/#beyond-the-front-range-slice' | relative_url }}) | Covers the status of groundwater, municipal projects, land ownership, and other planned domains. |
